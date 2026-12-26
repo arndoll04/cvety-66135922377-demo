@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Цветы и съедобные букеты – Люберцы, Красная Горка, Наташинская улица</title>
+<meta name="description" content="Цветочный магазин на Наташинской улице в Люберцах: букеты, композиции с фруктами, закусочные букеты, доставка и самовывоз.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Цветы и съедобные букеты на Красной Горке">
+<meta property="og:image" content="assets/vaza.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a3132c'/%3E%3Ccircle cx='16' cy='17' r='9' fill='%23f39a2b'/%3E%3Cpath d='M16 8c1-4 4-5 7-5-1 4-3 5-7 5z' fill='%2316301d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600..800&family=Nunito+Sans:wght@400..800&display=swap">
+<style>
+:root { --v-canvas: #f39a2b; --v-surface: #e6efd6; --v-ink: #16301d; --v-ink-soft: #2c3d1c; --v-accent: #a3132c; --v-accent-ink: #fff6ea; --v-font-display: "Bitter", Georgia, serif; --v-font-text: "Nunito Sans", "Segoe UI", sans-serif; --gut: clamp(18px, 4.6vw, 72px); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--v-canvas); color: var(--v-ink); font: 400 1.08rem/1.58 var(--v-font-text); }
+img { display: block; width: 100%; height: auto; }
+h1, h2, p, figure, blockquote, dl, dd, ul { margin: 0; padding: 0; }
+h1, h2 { font-family: var(--v-font-display); font-weight: 800; letter-spacing: -.03em; text-wrap: balance; }
+h1 { font-size: clamp(2.35rem, 4.3vw, 4.5rem); line-height: 1; }
+h2 { font-size: clamp(2rem, 3.9vw, 3.8rem); line-height: 1.04; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--v-ink); outline-offset: 3px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 12px 26px; border-radius: 10px; background: var(--v-accent); color: var(--v-accent-ink); font-weight: 800; text-decoration: none; text-align: center; }
+.btn.ghost { background: transparent; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* первый экран: букет, который разбирают по продуктам */
+.hero { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); min-height: 100svh; }
+.pic { position: relative; overflow: hidden; background: #d9d3cd; }
+.pic .in { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+.pic .in img { height: 100%; object-fit: cover; }
+.dot { position: absolute; transform: translate(-50%, -50%); border: 0; cursor: pointer; font: 800 .98rem/1 var(--v-font-text); min-height: 44px; padding: 0 14px; border-radius: 22px; background: var(--v-accent-ink); color: var(--v-ink); white-space: nowrap; transition: background .18s, color .18s; }
+.dot[aria-pressed=true] { background: var(--v-ink); color: var(--v-accent-ink); }
+.dot[aria-pressed=true]::before { content: "✓ "; }
+.side { padding: clamp(24px, 4vh, 48px) var(--gut) clamp(28px, 5vh, 56px) clamp(24px, 4vw, 64px); display: flex; flex-direction: column; justify-content: space-between; gap: 26px; }
+.logo { font: 800 1.25rem/1.2 var(--v-font-display); text-decoration: none; }
+.lead { display: grid; gap: 16px; } .lead p { max-width: 32em; }
+.make { display: grid; gap: 16px; }
+.tabs { display: flex; gap: 22px; }
+.tabs button { all: unset; cursor: pointer; font: 700 1.2rem/1.3 var(--v-font-display); padding: 8px 0; border-bottom: 4px solid transparent; }
+.tabs button[aria-pressed=true] { border-color: var(--v-accent); } .tabs button:focus-visible { outline: 3px solid var(--v-ink); outline-offset: 4px; }
+.make output { display: block; background: var(--v-surface); padding: 18px 22px; min-height: 6.6em; border-radius: 4px; border-left: 10px solid var(--v-ink); }
+
+.more { background: var(--v-surface); padding: clamp(64px, 8vw, 124px) var(--gut); display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr); gap: 36px clamp(16px, 2.4vw, 40px); align-items: end; }
+.more h2 { grid-column: 1 / 3; } .more > p { align-self: end; }
+.more img { border-radius: 10px; object-fit: cover; aspect-ratio: 4 / 5; } .more figure:first-of-type img { aspect-ratio: 1 / 1; }
+figcaption { margin-top: 12px; }
+
+.plain { background: var(--v-ink); color: var(--v-accent-ink); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr) minmax(0, .8fr); align-items: stretch; }
+.plain > div { padding: clamp(56px, 7vw, 110px) clamp(24px, 4vw, 64px) clamp(56px, 7vw, 110px) var(--gut); display: grid; gap: 22px; align-content: center; justify-items: start; }
+.plain img { height: 100%; object-fit: cover; aspect-ratio: 3 / 4; } .plain :focus-visible { outline-color: var(--v-canvas); }
+
+.says { padding: clamp(64px, 8vw, 124px) var(--gut); display: grid; gap: 44px; }
+.says .row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px clamp(28px, 6vw, 100px); }
+.says .big { font: 700 clamp(1.4rem, 2.3vw, 2.15rem)/1.32 var(--v-font-display); letter-spacing: -.015em; }
+.says .two { display: grid; gap: 32px; align-content: start; } .says figcaption { font-weight: 800; }
+
+.come { background: var(--v-accent); color: var(--v-accent-ink); padding: clamp(60px, 7vw, 110px) var(--gut) clamp(48px, 5vw, 80px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px clamp(28px, 6vw, 100px); }
+.come > div { display: grid; gap: 26px; align-content: start; } .come .btn:first-child { background: var(--v-canvas); color: var(--v-ink); } .come :focus-visible { outline-color: var(--v-accent-ink); }
+.come dl { display: grid; gap: 20px; } .come dd { font-size: 1.2rem; font-weight: 700; }
+footer { background: var(--v-accent); color: var(--v-accent-ink); padding: 0 var(--gut) 28px; }
+.dock { display: none; }
+
+@media (max-width: 1080px) and (min-width: 861px) { .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (max-width: 860px) {
+  .hero, .plain, .says .row, .come { grid-template-columns: minmax(0, 1fr); } .hero { min-height: 0; }
+  .side { display: contents; } .logo { order: 0; padding: 18px var(--gut) 0; } .lead { order: 1; padding: 16px var(--gut) 22px; gap: 12px; } .make { order: 3; padding: 18px var(--gut) 52px; }
+  .pic { order: 2; aspect-ratio: 1 / 1.06; } .dot { font-size: .9rem; padding: 0 10px; min-height: 40px; }
+  .more { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; } .more h2, .more > p, .more figure:first-of-type { grid-column: 1 / -1; }
+  .plain { grid-template-columns: repeat(2, minmax(0, 1fr)); } .plain > div { grid-column: 1 / -1; padding: 56px var(--gut) 40px; }
+  footer { padding-bottom: 104px; }
+  .dock { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1.6fr 1fr; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--v-ink); color: var(--v-accent-ink); } .dock .btn { padding: 10px 8px; min-height: 52px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="pic" data-pic><div class="in" data-in></div></div>
+  <div class="side">
+    <a class="logo" href="#top">Цветы на Наташинской</a>
+    <div class="lead"><h1>Цветы и съедобные букеты на&nbsp;Красной Горке</h1><p>Отметьте на фото, что положить в букет. Список сам превратится в сообщение для магазина.</p></div>
+    <div class="make">
+      <div class="tabs"><button type="button" data-tab="0" aria-pressed="true">С фруктами</button><button type="button" data-tab="1" aria-pressed="false">С закусками</button></div>
+      <output data-out aria-live="polite"></output>
+      <div class="acts"><a class="btn" data-ask href="https://wa.me/79150008989" target="_blank" rel="noopener">Отправить в WhatsApp</a><a class="btn ghost" href="tel:+79150008989">Позвонить</a></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="more">
+    <h2>Гранат к каллам, авокадо к игристому</h2><p>Это работы магазина с карточки на Яндекс Картах. Понравилось – спросите в переписке про похожий под ваш повод.</p>
+    <figure><img src="assets/granat.webp" alt="Букет с тёмными каллами и половинкой граната в чёрной плёнке" loading="lazy" width="828" height="807"><figcaption>Каллы, эвкалипт и гранат</figcaption></figure>
+    <figure><img src="assets/avokado.webp" alt="Коробка-чемоданчик с бутылкой, авокадо, виноградом, яблоком и цветами" loading="lazy" width="675" height="900"><figcaption>Чемоданчик с авокадо, виноградом и альстромерией</figcaption></figure>
+    <figure><img src="assets/shar.webp" alt="Прозрачный шар с жёлтыми перьями над корзинкой с розами и лимоном" loading="lazy" width="824" height="967"><figcaption>Корзинка с лимоном под прозрачным шаром</figcaption></figure>
+  </section>
+
+  <section class="plain">
+    <div><h2>Просто цветы здесь тоже есть</h2><p>Букеты и композиции, цветы в колбе, флорариумы, открытки и подарочная упаковка. Свадебную флористику делают под заказ. Есть доставка.</p><a class="btn" data-wa href="https://wa.me/79150008989" target="_blank" rel="noopener">Спросить, что есть сегодня</a></div>
+    <img src="assets/hrizantemy.webp" alt="Большой букет белых и розовых хризантем вечером у дома" loading="lazy" width="675" height="900">
+    <img src="assets/lyublyu.webp" alt="Букет с коралловыми розами, фиолетовой хризантемой и топпером «Люблю тебя»" loading="lazy" width="675" height="900">
+  </section>
+
+  <section class="says">
+    <h2>Позвонили, когда привезли нужные цветы</h2>
+    <div class="row">
+      <figure><blockquote class="big">«Очень благодарна владельцу магазина и продавцу-флористу! По моей просьбе связались со мной, когда было поступление определенных цветов. Собрали прекрасную композицию.»</blockquote><figcaption>Юлия, 9 марта</figcaption></figure>
+      <div class="two">
+        <figure><blockquote>«Собрали замечательный авторский букет на день рождения, цены не высокие, очень понравилась клиентоориентированность персонала, обязательно вернусь ещё!»</blockquote><figcaption>Ксения П., 17 октября 2024</figcaption></figure>
+        <figure><blockquote>«Собирают красивые букеты учитывая все пожелания жена всегда довольна»</blockquote><figcaption>Никита Альшевский, 7 октября 2025</figcaption></figure>
+        <p>На Яндекс Картах 4,3 – это 97 оценок и 44 отзыва. <a href="https://yandex.ru/maps/org/flowers_24_kara/66135922377/reviews/" target="_blank" rel="noopener">Читать все</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="come">
+    <div><h2>Ищите вывеску «Цветы» у&nbsp;остановки</h2><p>Остановка называется «Микрорайон Красная Горка», до магазина меньше минуты пешком.</p><div class="acts"><a class="btn" data-wa href="https://wa.me/79150008989" target="_blank" rel="noopener">Написать в WhatsApp</a><a class="btn ghost" href="https://yandex.ru/maps/org/flowers_24_kara/66135922377/" target="_blank" rel="noopener">Построить маршрут</a></div></div>
+    <dl><div><dt>Адрес</dt><dd>Люберцы, микрорайон Красная Горка, Наташинская улица</dd></div><div><dt>Телефон и WhatsApp</dt><dd><a href="tel:+79150008989">+7 (915) 000-89-89</a></dd></div><div><dt>Собираетесь поздно вечером или ночью</dt><dd>Сначала позвоните, чтобы вас дождались</dd></div><div><dt>Оплата</dt><dd>Можно картой</dd></div></dl>
+  </section>
+</main>
+<footer>Цветы на Наташинской, Люберцы</footer>
+<nav class="dock" aria-label="Быстрая связь"><a class="btn" data-wa href="https://wa.me/79150008989" target="_blank" rel="noopener">Написать в WhatsApp</a><a class="btn ghost" href="tel:+79150008989">Позвонить</a></nav>
+<script>
+(function () {
+  var wa = 'https://wa.me/79150008989?text=', $ = function (s) { return document.querySelector(s); };
+  document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = wa + encodeURIComponent('Здравствуйте! Хочу заказать букет. Что есть сегодня?'); });
+  // координаты – проценты от фото, fx/fy – центр кадра
+  var S = [
+    { img: 'vaza', w: 828, h: 866, fx: .5, fy: .5, alt: 'Букет из фруктов, ягод и роз в фиолетовой вазе', what: 'букет с фруктами', on: [0, 3],
+      d: [['Гранат', 'гранат', 55, 40], ['Клубника', 'клубника', 29, 43], ['Мандарин', 'мандарины', 66, 60], ['Киви', 'киви', 40, 57], ['Яблоко', 'яблоки', 32, 76], ['Груша', 'груша', 53, 80], ['Слива', 'сливы', 73, 72], ['Розы', 'розы', 72, 46]] },
+    { img: 'kolbaski', w: 825, h: 1100, fx: .5, fy: .36, alt: 'Букет из колбасок, сыра, помидоров черри и зелени в крафтовой бумаге', what: 'закусочный букет', on: [0, 1],
+      d: [['Колбаски', 'колбаски', 50, 44], ['Сыр-косичка', 'сыр-косичка', 32, 51], ['Черри', 'помидоры черри', 33, 24], ['Чёрный хлеб', 'чёрный хлеб', 61, 57], ['Кола', 'кола', 53, 17], ['Зелень', 'зелень', 82, 32]] }];
+  var k = 0, pick = S.map(function (s) { return s.on.slice(); }), pic = $('[data-pic]'), box = $('[data-in]');
+  function fit() {
+    var s = S[k], W = pic.clientWidth, H = pic.clientHeight, z = Math.max(W / s.w, H / s.h), w = s.w * z, h = s.h * z;
+    box.style.width = w + 'px'; box.style.height = h + 'px';
+    var x = Math.min(0, Math.max(W - w, W / 2 - s.fx * w)), y = Math.min(0, Math.max(H - h, H / 2 - s.fy * h));
+    box.style.left = x + 'px'; box.style.top = y + 'px'; box.style.transform = 'none';
+    // подпись у края кадра не должна обрезаться
+    box.querySelectorAll('.dot').forEach(function (b, i) { var c = s.d[i][2] / 100 * w + x, r = b.offsetWidth / 2 + 8; b.style.left = (Math.min(W - r, Math.max(r, c)) - x) + 'px'; });
+  }
+  function say() {
+    var s = S[k], l = pick[k].slice().sort().map(function (i) { return s.d[i][1]; });
+    var t = 'Здравствуйте! Хочу ' + s.what + (l.length ? ', чтобы внутри было: ' + l.join(', ') : '. Состав подскажите сами') + '. Когда сможете собрать и сколько это будет стоить?';
+    $('[data-out]').textContent = t; $('[data-ask]').href = wa + encodeURIComponent(t);
+  }
+  function show(n) {
+    k = n; var s = S[k]; box.innerHTML = '<img src="assets/' + s.img + '.webp" alt="' + s.alt + '" width="' + s.w + '" height="' + s.h + '">';
+    s.d.forEach(function (d, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'dot'; b.textContent = d[0]; b.style.top = d[3] + '%';
+      b.setAttribute('aria-pressed', pick[k].indexOf(i) > -1);
+      b.addEventListener('click', function () { var j = pick[k].indexOf(i); j > -1 ? pick[k].splice(j, 1) : pick[k].push(i); b.setAttribute('aria-pressed', j < 0); fit(); say(); });
+      box.appendChild(b);
+    });
+    document.querySelectorAll('[data-tab]').forEach(function (b) { b.setAttribute('aria-pressed', +b.dataset.tab === k); }); fit(); say();
+  }
+  document.querySelectorAll('[data-tab]').forEach(function (b) { b.addEventListener('click', function () { show(+b.dataset.tab); }); });
+  addEventListener('resize', fit); show(0); if (document.fonts) document.fonts.ready.then(fit);
+})();
+</script>
+</body>
+</html>
